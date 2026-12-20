@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Online Result</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#efefef;
+    margin:0;
+    text-align:center;
+}
+
+.header{
+    background:white;
+    padding:20px;
+}
+
+.header h1{
+    color:#1a237e;
+    margin:10px 0;
+}
+.header h2{
+    color:#1a237e;
+    margin:10px 0;
+}
+
+.result-title{
+    color:orange;
+    font-size:55px;
+    margin:30px 0;
+}
+
+.box{
+    background:white;
+    width:90%;
+    max-width:600px;
+    margin:auto;
+    padding:40px;
+    border-radius:5px;
+    box-shadow:0 0 5px #ccc;
+    text-align:left;
+}
+
+label{
+    font-size:24px;
+}
+
+input{
+    width:100%;
+    padding:15px;
+    font-size:22px;
+    margin-top:10px;
+}
+
+button{
+    margin-top:20px;
+    padding:15px 30px;
+    font-size:22px;
+    background:#1fa9dc;
+    color:white;
+    border:none;
+    border-radius:5px;
+}
+
+button:hover{
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+<div style="display:flex; align-items:center; justify-content:center;">
+    <img src="https://drive.google.com/thumbnail?id=1Rlrk9Mk9_x3NwNbEugLWUXU7rAHPAZTe&sz=w500" width="80" height="80" alt="Logo">
+
+    <div style="margin-left:15px;">
+
+    <h2>शिवाजी विद्यापीठ, कोल्हापूर </h2>
+    <h1>SHIVAJI UNIVERSITY, KOLHAPUR</h1>
+</div>
+</div>
+</div>
+
+<h2 class="result-title">ONLINE RESULT</h2>
+
+<div class="box">
+    <label>University PRN *</label><br>
+
+    <input type="text" id="prn" placeholder="Enter PRN">
+
+    <button onclick="viewResult()">View</button>
+</div>
+
+<script>
+function viewResult(){
+    let prn = document.getElementById("prn").value;
+
+    if(prn=="2024022164"){
+        window.open("https://drive.google.com/file/d/1Mc8-ErY9fIvqCA6oN2402mJrYnN4YFCR/view?usp=drivesdk");
+    }
+    else if(prn=="2024060354"){
+        window.open("https://drive.google.com/file/d/1JIwoVV5aOrKxdRTFlZaSikhKhKgBTKP_/view?usp=drivesdk");
+    }
+    else if(prn=="2024060355"){
+        window.open("IMG_20241217_134529.jpg");
+    }
+    else if(prn=="2024022162"){
+        window.open("WhatsApp Image 2026-05-30 at 10.12.06 PM.jpeg");
+    }
+    else if(prn=="2024018442"){
+        window.open("https://drive.google.com/file/d/1Bs9nwMZGUlCFZSNu0Q4PxJ6Epg5-d_Av/view?usp=drivesdk");
+    }
+    else if(prn=="2024060356"){
+        window.open("https://drive.google.com/file/d/1Z2SZ56x2uk3JEgs4lcBzXqza5f3cscNc/view?usp=drivesdk");
+    }
+    else if(prn=="2024022182"){
+        window.open("https://drive.google.com/file/d/1oX2XZw4SiOFlrIu9aDWybxb3dIMwQeGx/view?usp=drivesdk");
+    }
+    else if(prn=="2024022181"){
+        window.open("https://drive.google.com/file/d/1XF5R0lDEdYzuejOO8-ogoHwT6197qJ6b/view?usp=drivesdk");
+    }
+    else if(prn=="2024022169"){
+        window.open("https://drive.google.com/file/d/1Y-Gj2hb1DxUNsbPEVmpj6vvyBU2y7tRV/view?usp=drivesdk");
+    }
+     else if(prn=="202420245"){
+        window.open("https://drive.google.com/file/d/10RPBlGFjhY2K--EwiX0f7RUF8inrvx-8/view?usp=drivesdk");
+    }
+
+    
+
+    else{
+        alert("PRN Not Found");
+    }
+}
+</script>
+</body>
+</html>
+
+

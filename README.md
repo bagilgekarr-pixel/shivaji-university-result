@@ -1,1 +1,0 @@
-# shivaji-university-result
